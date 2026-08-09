@@ -519,3 +519,20 @@ Build a production-style modern data platform demonstrating:
 
 
 This project demonstrates practical skills for a Data Engineer role.
+
+
+## Raw Data Format
+
+Raw Layer uses JSON Lines format.
+
+Reason:
+
+- Spark distributed processing friendly
+- One record per line
+- Easy partition processing
+- Common in data lake ingestion
+
+Example:
+
+{"id":1,"name":"job1"}
+{"id":2,"name":"job2"}

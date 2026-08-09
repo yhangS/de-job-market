@@ -25,5 +25,6 @@ Thumbs.db
 *.json
 *.parquet*
 *SUCCESS*
+data/
 data/raw/
 data/processed/
